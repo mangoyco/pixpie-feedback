@@ -2,6 +2,8 @@
 
 [English](./README.md) | **简体中文** | [日本語](./README.ja.md)
 
+[![Pixpie 标志旁是沙丘、暮色和瀑布的三图拼贴](./assets/pixpie-cover.png)](https://pixpie.cc/zh/)
+
 [Pixpie](https://pixpie.cc/zh/) 是一个免费在线拼图工具。打开浏览器就能排版，照片在设备上处理。
 
 这里是 Pixpie 的公开反馈区。遇到问题、有功能建议，或想问怎么做一张图，都欢迎来聊。这个仓库不包含 Pixpie 的应用源码。

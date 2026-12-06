@@ -2,6 +2,8 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | **日本語**
 
+[![Pixpie のロゴと、砂丘・夕空・滝の3枚を組み合わせたコラージュ](./assets/pixpie-cover.png)](https://pixpie.cc/ja/)
+
 [Pixpie](https://pixpie.cc/ja/) は、ブラウザーで写真を組み合わせてコラージュを作れる無料ツールです。写真はお使いの端末上で処理されます。
 
 ここは Pixpie の公開フィードバック窓口です。不具合の報告、機能へのご要望、使い方のご質問などをお寄せください。このリポジトリには、Pixpie 本体のソースコードは含まれていません。

@@ -2,6 +2,8 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md)
 
+[![Pixpie logo beside a three-photo collage of dunes, a sunset sky, and a waterfall](./assets/pixpie-cover.png)](https://pixpie.cc/)
+
 [Pixpie](https://pixpie.cc/) is a free, browser-based tool for making photo collages. Photos are processed on your device.
 
 This is the public feedback repository for Pixpie. You can report a bug, suggest an improvement, or ask for help. It does not contain the application's source code.
